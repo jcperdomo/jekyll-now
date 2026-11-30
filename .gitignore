@@ -12,3 +12,6 @@ package.json
 
 # Global ~/.gitignore_global blocks all *.pdf; keep teaching PDFs tracked
 !teaching/**/*.pdf
+
+# Claude Code local settings
+.claude/settings.local.json
