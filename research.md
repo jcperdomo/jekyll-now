@@ -6,6 +6,10 @@ permalink: /research/
 
 ## Publications
 
+[Trust and Verification in the New Data Economy](https://arxiv.org/pdf/2612.00331)   
+Pablo D. Azar, Shafi Goldwasser, Ankur Moitra, **JCP**      
+*preprint, 2026*  
+
 [Stabilizing Performative Feedback Loops with Minimal Model Deployments](https://arxiv.org/pdf/2609.14065)   
 Gabriele Farina\*, **JCP**\*      
 *preprint, 2026*  
